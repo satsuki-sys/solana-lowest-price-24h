@@ -6,7 +6,7 @@ concrete reason. Deterministic, no network, no secrets.
 """
 import os
 
-ENTRY = "SOL bottoms at $53.02 — retests the Dec 5 weekly low, the 17% slide finally cracking the Dec 6 floor."
+ENTRY = "SOL bottoms at $53.02 — retests the Dec 5 weekly low as the 17% slide finally cracks the Dec 6 floor."
 
 def main():
     os.makedirs("/output", exist_ok=True)
