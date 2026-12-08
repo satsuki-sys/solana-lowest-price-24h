@@ -17,9 +17,9 @@ def build_call() -> str:
     slide = "a 17% slide over seven days"
     broken_floor = "the Dec 6 floor giving way"
     return (
-        f"**{level} is Solana's lowest price in {horizon} — "
+        f"{level} is Solana's lowest price in {horizon} — "
         f"{weekly_low} marks the bottom after {slide}, "
-        f"with {broken_floor}.**"
+        f"with {broken_floor}."
     )
 
 
